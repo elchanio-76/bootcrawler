@@ -217,15 +217,6 @@ async def main():
     write_json_report(page_data, "report.json")
     print("Report written to report.json")
 
-    """
-    for data in page_data.values():
-        print(f"URL: {data['url']}")
-        print(f"Links: {data['outgoing_links']}")
-        print(f"Images: {data['image_urls']}")
-        print(f"Headings: {data['heading']}")
-        print(f"Paragraphs: {data['first_paragraph']}")
-        print("-" * 50)
-    """
 
 
 if __name__ == "__main__":
